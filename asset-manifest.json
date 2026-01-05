@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/my-cat/static/css/main.ce870cd4.css",
+    "main.js": "/my-cat/static/js/main.cfdee326.js",
+    "index.html": "/my-cat/index.html",
+    "main.ce870cd4.css.map": "/my-cat/static/css/main.ce870cd4.css.map",
+    "main.cfdee326.js.map": "/my-cat/static/js/main.cfdee326.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce870cd4.css",
+    "static/js/main.cfdee326.js"
+  ]
+}
