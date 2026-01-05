@@ -1,0 +1,68 @@
+/* =========================
+   Cute Kitty Theme Tokens
+   ========================= */
+
+:root {
+    --radius: 28px;
+}
+
+/* 🌙 Dark - cute night mode */
+:root.dark {
+    --bg: #0b1020;
+    --card: rgba(255, 255, 255, 0.10);
+    --border: rgba(255, 255, 255, 0.16);
+    --text: #ffffff;
+    --muted: rgba(255, 255, 255, 0.72);
+
+    --shadow: 0 20px 70px rgba(0, 0, 0, 0.55);
+    --glow: 0 0 45px rgba(255, 170, 255, 0.12);
+
+    --pink: #ff6bd6;
+    --purple: #a78bfa;
+    --blue: #7dd3fc;
+    --mint: #86efac;
+    --yellow: #fde68a;
+}
+
+/* ☀️ Light - pastel day mode */
+:root.light {
+    --bg: #fff7fb;
+    --card: rgba(255, 255, 255, 0.78);
+    --border: rgba(0, 0, 0, 0.08);
+    --text: #1b1b2a;
+    --muted: rgba(0, 0, 0, 0.58);
+
+    --shadow: 0 20px 70px rgba(21, 34, 66, 0.15);
+    --glow: 0 0 45px rgba(255, 107, 214, 0.10);
+
+    --pink: #ff6bd6;
+    --purple: #8b5cf6;
+    --blue: #38bdf8;
+    --mint: #22c55e;
+    --yellow: #fbbf24;
+}
+
+/* Cute gradient background */
+.app-bg {
+    background:
+        radial-gradient(900px 500px at 15% 10%, rgba(255, 107, 214, 0.22), transparent 60%),
+        radial-gradient(900px 500px at 85% 15%, rgba(56, 189, 248, 0.20), transparent 60%),
+        radial-gradient(900px 600px at 40% 95%, rgba(167, 139, 250, 0.18), transparent 65%),
+        var(--bg);
+}
+
+/* Glass panel */
+.glass {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    backdrop-filter: blur(14px);
+    box-shadow: var(--shadow);
+}
+
+/* Cute gradient button */
+.btn-cute {
+    background: linear-gradient(135deg, var(--pink), var(--purple), var(--blue));
+    color: white;
+    box-shadow: 0 16px 40px rgba(255, 107, 214, 0.25);
+}
